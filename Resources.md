@@ -1,0 +1,1 @@
+A culmination of learning resources, project relevant documentation links, and applicable packages/plugins etc. 
